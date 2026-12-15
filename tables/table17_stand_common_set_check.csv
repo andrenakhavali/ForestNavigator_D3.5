@@ -1,0 +1,13 @@
+Model,Country,Climate,Option,All stands,Included,Excluded,Share excluded
+3D-CMCC-FEM,Italy,+2 °C,AM1,34,104,-53,44 %
+3D-CMCC-FEM,Italy,+3 °C,AM1,42,112,-46,44 %
+3D-CMCC-FEM,Italy,+4 °C,AM1,40,112,-50,44 %
+3D-CMCC-FEM,Italy,+2 °C,AM3,21,124,-77,52 %
+3D-CMCC-FEM,Italy,+3 °C,AM3,26,132,-74,52 %
+3D-CMCC-FEM,Italy,+4 °C,AM3,28,136,-75,51 %
+3D-CMCC-FEM,Italy,+2 °C,AM2,59,122,-51,37 %
+3D-CMCC-FEM,Italy,+3 °C,AM2,73,140,-44,37 %
+3D-CMCC-FEM,Italy,+4 °C,AM2,72,140,-47,37 %
+3D-CMCC-FEM,Italy,+2 °C,AM4,37,160,-103,47 %
+3D-CMCC-FEM,Italy,+3 °C,AM4,49,172,-94,46 %
+3D-CMCC-FEM,Italy,+4 °C,AM4,54,177,-89,46 %

@@ -1,0 +1,145 @@
+Species,Management,Climate,Estimation,MAI fit score,CAI fit score,DBH fit score,Height fit score,Very High level,Level / bound,Accepted,Held-out MAI R²
+Abies alba,No management,Reference,Reference set,0.74,0.66,0.72,0.83,2.67,0.48,Yes,n.a.
+Abies alba,No management,+2 °C,Upper envelope,0.82,0.80,0.87,0.85,2.49,0.45,Yes,0.65
+Abies alba,No management,+3 °C,Upper envelope,0.85,0.80,0.84,0.83,2.25,0.41,Yes,0.64
+Abies alba,No management,+4 °C,Upper envelope,0.83,0.79,0.86,0.82,2.28,0.41,Yes,0.62
+Abies alba,BAU,Reference,Upper envelope,0.66,0.52,0.87,0.89,2.56,0.46,Yes,0.49
+Abies alba,BAU,+2 °C,Upper envelope,0.64,0.50,0.86,0.90,2.62,0.47,Yes,0.61
+Abies alba,BAU,+3 °C,Upper envelope,0.63,0.51,0.86,0.89,2.59,0.47,Yes,0.52
+Abies alba,BAU,+4 °C,Upper envelope,0.64,0.51,0.86,0.89,2.69,0.49,Yes,0.61
+Abies alba,AM,Reference,"Least squares, MAI",0.56,0.62,0.84,0.81,0.94,0.17,Yes,0.20
+Abies alba,AM,+2 °C,"Upper envelope, adjusted",0.67,0.51,0.67,0.89,1.60,0.29,Yes,0.50
+Abies alba,AM,+3 °C,"Upper envelope, adjusted",0.70,0.51,0.78,0.88,1.53,0.28,Yes,0.49
+Abies alba,AM,+4 °C,"Least squares, MAI and CAI",0.68,0.63,0.80,0.89,0.81,0.15,No,0.52
+Betula pubescens,No management,Reference,Reference set,0.50,0.67,0.82,0.84,0.59,0.16,Yes,n.a.
+Betula pubescens,No management,+2 °C,"Upper envelope, adjusted",0.68,0.59,0.85,0.88,1.14,0.30,Yes,0.09
+Betula pubescens,No management,+3 °C,Upper envelope,0.68,0.75,0.84,0.88,1.17,0.31,Yes,0.15
+Betula pubescens,No management,+4 °C,Upper envelope,0.64,0.70,0.85,0.88,0.91,0.24,Yes,0.00
+Betula pubescens,BAU,Reference,Upper envelope,0.81,0.83,0.68,0.96,1.61,0.43,Yes,0.64
+Betula pubescens,BAU,+2 °C,Upper envelope,0.82,0.86,0.67,0.96,1.60,0.43,Yes,0.64
+Betula pubescens,BAU,+3 °C,Upper envelope,0.81,0.84,0.68,0.97,1.67,0.45,Yes,0.62
+Betula pubescens,BAU,+4 °C,Upper envelope,0.82,0.82,0.67,0.97,1.69,0.45,Yes,0.63
+Betula pubescens,AM,Reference,Upper envelope,0.61,0.72,0.91,0.93,0.97,0.26,Yes,0.26
+Betula pubescens,AM,+2 °C,Upper envelope,0.62,0.69,0.86,0.95,0.95,0.25,Yes,0.25
+Betula pubescens,AM,+3 °C,Upper envelope,0.54,0.68,0.86,0.93,1.02,0.27,Yes,0.26
+Betula pubescens,AM,+4 °C,Upper envelope,0.68,0.65,0.84,0.91,1.00,0.27,Yes,n.a.
+Castanea sativa,No management,Reference,Reference set,0.75,0.74,0.70,0.65,2.50,0.44,Yes,n.a.
+Castanea sativa,No management,+2 °C,Upper envelope,0.83,0.75,0.77,0.60,2.43,0.43,Yes,0.65
+Castanea sativa,No management,+3 °C,Upper envelope,0.81,0.76,0.73,0.60,2.46,0.44,Yes,0.61
+Castanea sativa,No management,+4 °C,Upper envelope,0.82,0.76,0.70,0.58,2.38,0.42,Yes,0.61
+Castanea sativa,BAU,Reference,Upper envelope,0.70,0.66,0.87,0.74,1.95,0.35,Yes,0.42
+Castanea sativa,BAU,+2 °C,Reference settings,0.68,0.67,0.88,0.76,1.93,0.34,Yes,0.43
+Castanea sativa,BAU,+3 °C,Upper envelope,0.67,0.66,0.84,0.72,1.96,0.35,Yes,0.27
+Castanea sativa,BAU,+4 °C,Upper envelope,0.65,0.60,0.84,0.70,1.96,0.35,Yes,0.22
+Castanea sativa,AM,Reference,"Least squares, MAI",0.82,0.79,0.74,0.59,0.45,0.08,Yes,0.29
+Castanea sativa,AM,+2 °C,Upper envelope,0.78,0.68,0.86,0.58,0.53,0.09,Yes,-1.48
+Castanea sativa,AM,+3 °C,Upper envelope,0.67,0.56,0.77,0.51,0.45,0.08,Yes,-0.94
+Castanea sativa,AM,+4 °C,"Least squares, MAI",0.85,0.81,0.87,0.61,0.47,0.08,Yes,-0.42
+Fagus sylvatica,No management,Reference,Reference set,0.80,0.50,0.73,0.86,3.28,0.67,Yes,n.a.
+Fagus sylvatica,No management,+2 °C,Upper envelope,0.74,0.50,0.77,0.88,2.95,0.60,Yes,0.57
+Fagus sylvatica,No management,+3 °C,"Least squares, MAI",0.85,0.52,0.78,0.86,2.50,0.51,Yes,0.73
+Fagus sylvatica,No management,+4 °C,Upper envelope,0.80,0.58,0.82,0.87,2.98,0.61,Yes,0.64
+Fagus sylvatica,BAU,Reference,Upper envelope,0.61,0.52,0.73,0.84,3.15,0.64,Yes,0.56
+Fagus sylvatica,BAU,+2 °C,Upper envelope,0.59,0.50,0.73,0.84,3.20,0.65,Yes,0.63
+Fagus sylvatica,BAU,+3 °C,"Least squares, MAI",0.67,0.53,0.72,0.82,3.18,0.65,Yes,0.62
+Fagus sylvatica,BAU,+4 °C,"Least squares, MAI",0.68,0.52,0.70,0.80,3.18,0.64,Yes,0.55
+Fagus sylvatica,AM,Reference,Upper envelope,0.60,0.62,0.81,0.80,2.56,0.52,Yes,0.56
+Fagus sylvatica,AM,+2 °C,Upper envelope,0.61,0.59,0.81,0.80,2.53,0.51,Yes,0.61
+Fagus sylvatica,AM,+3 °C,Upper envelope,0.61,0.61,0.79,0.77,2.50,0.51,Yes,0.59
+Fagus sylvatica,AM,+4 °C,Upper envelope,0.60,0.59,0.79,0.77,2.55,0.52,Yes,0.60
+Larix decidua,No management,Reference,Reference set,0.63,0.66,0.50,0.51,1.19,0.27,Yes,n.a.
+Larix decidua,No management,+2 °C,Upper envelope,0.83,0.54,0.50,0.53,1.12,0.25,Yes,0.62
+Larix decidua,No management,+3 °C,Upper envelope,0.80,0.62,0.50,0.51,1.09,0.24,Yes,0.74
+Larix decidua,No management,+4 °C,Upper envelope,0.84,0.50,0.69,0.55,1.14,0.25,Yes,0.66
+Larix decidua,BAU,Reference,Upper envelope,0.86,0.81,0.62,0.69,1.30,0.29,Yes,0.75
+Larix decidua,BAU,+2 °C,"Upper envelope, adjusted",0.82,0.74,0.64,0.74,1.23,0.27,Yes,0.65
+Larix decidua,BAU,+3 °C,Upper envelope,0.83,0.74,0.64,0.70,1.13,0.25,Yes,0.69
+Larix decidua,BAU,+4 °C,"Upper envelope, adjusted",0.79,0.73,0.65,0.68,1.11,0.25,Yes,0.66
+Larix decidua,AM,Reference,Reference settings,0.63,0.74,0.75,0.82,0.56,0.13,Yes,-0.28
+Larix decidua,AM,+2 °C,Upper envelope,0.80,0.78,0.89,0.84,0.53,0.12,Yes,-0.23
+Larix decidua,AM,+3 °C,Upper envelope,0.84,0.75,0.91,0.85,0.52,0.12,Yes,-0.02
+Larix decidua,AM,+4 °C,Upper envelope,0.83,0.79,0.89,0.83,0.52,0.12,Yes,-0.43
+Picea abies,No management,Reference,Reference set,0.67,0.76,0.79,0.83,2.02,0.32,Yes,n.a.
+Picea abies,No management,+2 °C,Upper envelope,0.64,0.77,0.81,0.87,1.95,0.31,Yes,0.17
+Picea abies,No management,+3 °C,Upper envelope,0.64,0.77,0.83,0.85,1.92,0.31,Yes,0.20
+Picea abies,No management,+4 °C,Upper envelope,0.65,0.76,0.85,0.81,1.82,0.29,Yes,0.23
+Picea abies,BAU,Reference,Upper envelope,0.94,0.81,0.95,0.98,3.88,0.62,Yes,0.72
+Picea abies,BAU,+2 °C,Upper envelope,0.97,0.74,0.89,0.98,3.79,0.61,Yes,0.71
+Picea abies,BAU,+3 °C,Upper envelope,0.97,0.75,0.94,0.98,3.82,0.61,Yes,0.75
+Picea abies,BAU,+4 °C,Upper envelope,0.97,0.78,0.94,0.98,3.77,0.60,Yes,0.77
+Picea abies,AM,Reference,"Least squares, MAI",0.52,0.91,0.97,0.95,1.73,0.28,Yes,-0.04
+Picea abies,AM,+2 °C,Upper envelope,0.51,0.90,0.96,0.96,3.34,0.53,Yes,-0.25
+Picea abies,AM,+3 °C,Upper envelope,0.51,0.89,0.95,0.94,3.50,0.56,Yes,-0.29
+Picea abies,AM,+4 °C,Upper envelope,0.52,0.90,0.92,0.94,3.35,0.54,Yes,-0.25
+Pinus halepensis,No management,Reference,Reference set,0.77,0.52,0.72,0.88,1.99,0.44,Yes,n.a.
+Pinus halepensis,No management,+2 °C,Upper envelope,0.68,0.68,0.77,0.82,1.99,0.44,Yes,0.34
+Pinus halepensis,No management,+3 °C,Upper envelope,0.78,0.67,0.79,0.79,1.98,0.44,Yes,0.30
+Pinus halepensis,No management,+4 °C,Upper envelope,0.78,0.65,0.71,0.80,1.92,0.43,Yes,0.34
+Pinus halepensis,BAU,Reference,Reference settings,0.90,0.75,0.86,0.93,2.06,0.46,Yes,0.43
+Pinus halepensis,BAU,+2 °C,Reference settings,0.87,0.53,0.83,0.93,2.03,0.45,Yes,0.54
+Pinus halepensis,BAU,+3 °C,Upper envelope,0.88,0.72,0.85,0.95,1.89,0.42,Yes,0.47
+Pinus halepensis,BAU,+4 °C,Upper envelope,0.88,0.70,0.85,0.95,1.73,0.39,Yes,0.58
+Pinus halepensis,AM,Reference,"Upper envelope, adjusted",0.87,0.72,0.88,0.94,4.49,1.00,Yes,0.51
+Pinus halepensis,AM,+2 °C,Upper envelope,0.86,0.60,0.84,0.94,4.49,1.00,Yes,0.46
+Pinus halepensis,AM,+3 °C,"Upper envelope, adjusted",0.86,0.70,0.85,0.95,4.49,1.00,Yes,0.51
+Pinus halepensis,AM,+4 °C,Upper envelope,0.85,0.67,0.88,0.94,4.49,1.00,Yes,0.48
+Pinus radiata,No management,Reference,Reference set,0.78,0.54,0.56,0.89,3.15,0.51,Yes,n.a.
+Pinus radiata,No management,+2 °C,Upper envelope,0.86,0.76,0.73,0.96,3.06,0.50,Yes,0.60
+Pinus radiata,No management,+3 °C,Upper envelope,0.86,0.74,0.86,0.92,3.09,0.50,Yes,0.57
+Pinus radiata,No management,+4 °C,Upper envelope,0.88,0.79,0.85,0.92,3.07,0.50,Yes,0.67
+Pinus radiata,BAU,Reference,Upper envelope,0.91,0.85,0.85,0.80,3.51,0.57,Yes,0.68
+Pinus radiata,BAU,+2 °C,Upper envelope,0.90,0.84,0.88,0.78,3.54,0.58,Yes,0.67
+Pinus radiata,BAU,+3 °C,Upper envelope,0.91,0.86,0.86,0.77,3.49,0.57,Yes,0.69
+Pinus radiata,BAU,+4 °C,Upper envelope,0.92,0.86,0.89,0.85,3.66,0.60,Yes,0.70
+Pinus radiata,AM,Reference,Upper envelope,0.77,0.78,0.75,0.77,2.36,0.38,Yes,-0.73
+Pinus radiata,AM,+2 °C,Upper envelope,0.77,0.77,0.73,0.77,2.53,0.41,Yes,-4.72
+Pinus radiata,AM,+3 °C,Upper envelope,0.77,0.79,0.75,0.79,2.44,0.40,Yes,-3.70
+Pinus radiata,AM,+4 °C,Upper envelope,0.78,0.63,0.61,0.70,2.45,0.40,Yes,-0.91
+Pinus sylvestris,No management,Reference,Reference set,0.79,0.60,0.79,0.85,2.55,0.57,Yes,n.a.
+Pinus sylvestris,No management,+2 °C,Upper envelope,0.79,0.58,0.89,0.86,2.52,0.56,Yes,0.51
+Pinus sylvestris,No management,+3 °C,Upper envelope,0.79,0.56,0.89,0.86,2.51,0.56,Yes,0.42
+Pinus sylvestris,No management,+4 °C,Upper envelope,0.80,0.60,0.88,0.86,2.50,0.55,Yes,0.45
+Pinus sylvestris,BAU,Reference,Upper envelope,0.84,0.77,0.82,0.90,3.31,0.73,Yes,0.63
+Pinus sylvestris,BAU,+2 °C,Upper envelope,0.81,0.77,0.81,0.92,3.06,0.68,Yes,0.63
+Pinus sylvestris,BAU,+3 °C,Upper envelope,0.86,0.75,0.73,0.89,3.30,0.73,Yes,0.66
+Pinus sylvestris,BAU,+4 °C,Upper envelope,0.83,0.78,0.85,0.89,3.39,0.75,Yes,0.68
+Pinus sylvestris,AM,Reference,Upper envelope,0.83,0.83,0.92,0.87,3.69,0.82,Yes,0.49
+Pinus sylvestris,AM,+2 °C,Upper envelope,0.82,0.84,0.92,0.82,3.64,0.81,Yes,0.50
+Pinus sylvestris,AM,+3 °C,Upper envelope,0.83,0.83,0.93,0.84,3.58,0.79,Yes,0.51
+Pinus sylvestris,AM,+4 °C,Upper envelope,0.80,0.80,0.93,0.84,3.63,0.80,Yes,0.51
+Populus tremula,No management,Reference,Reference set,0.61,0.53,0.51,0.50,2.83,0.79,Yes,n.a.
+Populus tremula,No management,+2 °C,"Least squares, MAI and CAI",0.53,0.50,0.68,0.50,1.38,0.38,Yes,0.48
+Populus tremula,No management,+3 °C,Joint optimisation,0.53,0.46,0.67,0.50,1.59,0.44,No,0.50
+Populus tremula,No management,+4 °C,Joint optimisation,0.50,0.52,0.70,0.50,1.65,0.46,Yes,n.a.
+Populus tremula,BAU,Reference,"Upper envelope, adjusted",0.83,0.73,0.93,0.88,3.54,0.98,Yes,0.62
+Populus tremula,BAU,+2 °C,"Upper envelope, adjusted",0.83,0.74,0.92,0.88,3.54,0.98,Yes,0.61
+Populus tremula,BAU,+3 °C,"Upper envelope, adjusted",0.86,0.77,0.78,0.89,3.54,0.98,Yes,0.60
+Populus tremula,BAU,+4 °C,"Upper envelope, adjusted",0.84,0.73,0.92,0.89,3.54,0.98,Yes,0.61
+Populus tremula,AM,Reference,"Upper envelope, adjusted",0.52,0.50,0.82,0.86,1.91,0.53,Yes,0.37
+Populus tremula,AM,+2 °C,"Upper envelope, adjusted",0.59,0.57,0.91,0.85,1.92,0.54,Yes,0.21
+Populus tremula,AM,+3 °C,"Upper envelope, adjusted",0.62,0.50,0.89,0.79,1.87,0.52,Yes,0.29
+Populus tremula,AM,+4 °C,"Upper envelope, adjusted",0.56,0.50,0.81,0.82,1.96,0.55,Yes,0.42
+Quercus cerris,No management,Reference,Reference set,0.74,0.61,0.63,0.77,2.08,0.54,Yes,n.a.
+Quercus cerris,No management,+2 °C,Upper envelope,0.79,0.66,0.86,0.73,2.04,0.52,Yes,0.69
+Quercus cerris,No management,+3 °C,Upper envelope,0.78,0.66,0.86,0.73,2.03,0.52,Yes,0.68
+Quercus cerris,No management,+4 °C,Upper envelope,0.78,0.63,0.86,0.73,2.13,0.55,Yes,0.69
+Quercus cerris,BAU,Reference,Upper envelope,0.82,0.78,0.94,0.75,1.52,0.39,Yes,0.61
+Quercus cerris,BAU,+2 °C,Upper envelope,0.76,0.80,0.93,0.76,1.66,0.43,Yes,0.67
+Quercus cerris,BAU,+3 °C,Upper envelope,0.85,0.77,0.92,0.74,1.56,0.40,Yes,0.65
+Quercus cerris,BAU,+4 °C,Upper envelope,0.85,0.78,0.93,0.74,1.61,0.41,Yes,0.67
+Quercus cerris,AM,Reference,"Least squares, MAI",0.81,0.53,0.80,0.91,2.82,0.73,Yes,0.37
+Quercus cerris,AM,+2 °C,"Least squares, MAI",0.84,0.51,0.79,0.90,2.82,0.72,Yes,0.43
+Quercus cerris,AM,+3 °C,Joint optimisation,0.81,0.59,0.78,0.91,3.59,0.92,Yes,0.41
+Quercus cerris,AM,+4 °C,Joint optimisation,0.79,0.61,0.78,0.90,3.59,0.92,Yes,0.47
+Quercus robur,No management,Reference,Reference set,0.90,0.74,0.91,0.78,2.86,0.76,Yes,n.a.
+Quercus robur,No management,+2 °C,Upper envelope,0.86,0.81,0.95,0.80,2.81,0.75,Yes,0.86
+Quercus robur,No management,+3 °C,Reference settings,0.76,0.61,0.77,0.74,2.75,0.73,Yes,0.81
+Quercus robur,No management,+4 °C,Upper envelope,0.87,0.70,0.91,0.72,2.75,0.73,Yes,0.85
+Quercus robur,BAU,Reference,Upper envelope,0.79,0.65,0.84,0.81,1.89,0.50,Yes,0.76
+Quercus robur,BAU,+2 °C,Upper envelope,0.77,0.59,0.74,0.88,1.83,0.49,Yes,0.75
+Quercus robur,BAU,+3 °C,Upper envelope,0.79,0.56,0.85,0.86,1.79,0.48,Yes,0.76
+Quercus robur,BAU,+4 °C,Upper envelope,0.84,0.66,0.86,0.84,2.01,0.54,Yes,0.79
+Quercus robur,AM,Reference,Upper envelope,0.84,0.54,0.79,0.73,0.88,0.23,Yes,0.67
+Quercus robur,AM,+2 °C,Upper envelope,0.86,0.55,0.82,0.78,0.97,0.26,Yes,0.73
+Quercus robur,AM,+3 °C,Upper envelope,0.84,0.54,0.79,0.76,0.92,0.25,Yes,0.70
+Quercus robur,AM,+4 °C,Upper envelope,0.82,0.54,0.79,0.75,0.99,0.26,Yes,0.71

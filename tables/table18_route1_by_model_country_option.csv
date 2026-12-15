@@ -1,0 +1,64 @@
+Model,Country,Option,"Area (1,000 ha)",Stands,Reference climate,+4 °C
+PICUS,Austria,AM1,682,109,-11 (-17 to +4),n.a.
+PICUS,Austria,AM2,682,109,-23 (-28 to -7),n.a.
+PICUS,Austria,AM3,66,21,0 (0 to +2),n.a.
+PICUS,Austria,AM4,682,109,-39 (-44 to -23),n.a.
+PICUS,Czechia,AM1,1009,147,-27 (-36 to -14),-32 (-41 to -21)
+PICUS,Czechia,AM2,1009,147,+31 (+20 to +52),+50 (+39 to +68)
+PICUS,Czechia,AM3,1009,147,-26 (-29 to -19),-24 (-28 to -16)
+PICUS,Czechia,AM4,1009,147,-4 (-12 to +12),+15 (+8 to +30)
+PICUS,Germany,AM1,8275,989,-164 (-198 to -137),-189 (-213 to -168)
+PICUS,Germany,AM2,8275,989,+340 (+308 to +375),+379 (+348 to +408)
+PICUS,Germany,AM3,8275,989,-119 (-148 to -96),-141 (-169 to -117)
+PICUS,Germany,AM4,8275,989,+30 (+2 to +58),+90 (+59 to +117)
+PICUS,France,AM1,4202,766,-187 (-212 to -167),-154 (-188 to -126)
+PICUS,France,AM2,4202,766,+72 (+56 to +89),+99 (+78 to +125)
+PICUS,France,AM3,4202,766,+3 (-11 to +21),-32 (-48 to -15)
+PICUS,France,AM4,4202,766,+4 (-12 to +25),+27 (+7 to +51)
+PICUS,Italy,AM1,165,72,+7 (+5 to +8),n.a.
+PICUS,Italy,AM2,165,72,+3 (+1 to +4),n.a.
+PICUS,Italy,AM3,739,171,-2 (-4 to 0),n.a.
+PICUS,Italy,AM4,739,171,-14 (-17 to -10),n.a.
+PICUS,Netherlands,AM1,40,19,0 (-1 to +1),-1 (-1 to 0)
+PICUS,Netherlands,AM2,40,19,-2 (-2 to -1),-1 (-2 to -1)
+PICUS,Netherlands,AM3,40,19,-2 (-2 to -1),-1 (-2 to -1)
+PICUS,Netherlands,AM4,40,19,-2 (-3 to -1),-1 (-2 to -1)
+PICUS,Poland,AM1,7003,739,+300 (+272 to +332),+230 (+200 to +267)
+PICUS,Poland,AM2,7003,739,+338 (+292 to +391),+276 (+228 to +329)
+PICUS,Poland,AM3,7003,739,+170 (+146 to +189),+121 (+95 to +147)
+PICUS,Poland,AM4,7003,739,+138 (+113 to +160),+114 (+86 to +140)
+PICUS,Romania,AM1,167,43,+5 (+4 to +8),+4 (+2 to +5)
+PICUS,Romania,AM2,167,43,+8 (+6 to +12),+3 (+2 to +8)
+PICUS,Romania,AM3,167,43,+2 (+1 to +4),+3 (+1 to +4)
+PICUS,Romania,AM4,167,43,+6 (+5 to +8),+7 (+6 to +9)
+PICUS,Slovenia,AM1,54,13,+4 (+3 to +4),+3 (+1 to +4)
+PICUS,Slovenia,AM2,54,13,+3 (+3 to +4),+5 (+4 to +5)
+PICUS,Slovenia,AM3,54,13,+1 (+1 to +1),+1 (0 to +1)
+PICUS,Slovenia,AM4,54,13,+5 (+5 to +5),+6 (+6 to +6)
+PICUS,Slovakia,AM1,132,28,-6 (-9 to 0),-6 (-8 to -3)
+PICUS,Slovakia,AM2,132,28,+6 (+6 to +8),+8 (+7 to +9)
+PICUS,Slovakia,AM3,132,28,-2 (-2 to -1),-1 (-1 to 0)
+PICUS,Slovakia,AM4,132,28,+2 (+1 to +3),+3 (+2 to +5)
+3D-CMCC-FEM,Spain,AM1,66,11,0 (-1 to +1),n.a.
+3D-CMCC-FEM,Spain,AM3,1473,160,-19 (-26 to -10),n.a.
+3D-CMCC-FEM,Spain,AM4,851,74,-82 (-93 to -62),n.a.
+3D-CMCC-FEM,Italy,AM1,2782,321,+160 (+149 to +170),+250 (+233 to +272)
+3D-CMCC-FEM,Italy,AM2,1896,304,+193 (+165 to +221),+254 (+228 to +277)
+3D-CMCC-FEM,Italy,AM3,3020,345,+260 (+252 to +271),+307 (+287 to +331)
+3D-CMCC-FEM,Italy,AM4,2135,328,+298 (+291 to +316),+349 (+338 to +366)
+3D-CMCC-FEM,Slovenia,AM1,102,50,0 (-1 to 0),-1 (-2 to -1)
+3D-CMCC-FEM,Slovenia,AM2,102,50,+5 (+5 to +5),+4 (+3 to +4)
+3D-CMCC-FEM,Slovenia,AM3,102,50,+2 (-1 to +2),+1 (-1 to +1)
+3D-CMCC-FEM,Slovenia,AM4,102,50,+3 (+3 to +3),+5 (+5 to +5)
+PREBAS,Finland,AM1,19612,3023,+109 (+97 to +123),+84 (+68 to +103)
+PREBAS,Finland,AM2,19612,3023,+109 (+98 to +120),+79 (+65 to +99)
+PREBAS,Finland,AM3,19612,3023,-2 (-33 to +30),-185 (-220 to -142)
+PREBAS,Finland,AM4,19612,3023,-34 (-64 to 0),-211 (-252 to -168)
+PREBAS,Norway,AM1,1185,97,+122 (+3 to +186),n.a.
+PREBAS,Norway,AM2,1185,97,+120 (-1 to +185),n.a.
+PREBAS,Norway,AM3,1185,97,+99 (+22 to +141),n.a.
+PREBAS,Norway,AM4,1185,97,+50 (+22 to +65),n.a.
+PREBAS,Sweden,AM1,25168,3811,+114 (+99 to +131),+112 (+91 to +141)
+PREBAS,Sweden,AM2,25168,3811,+100 (+81 to +120),+78 (+59 to +103)
+PREBAS,Sweden,AM3,25168,3811,-168 (-211 to -127),-320 (-383 to -265)
+PREBAS,Sweden,AM4,25168,3811,-203 (-251 to -158),-335 (-393 to -276)

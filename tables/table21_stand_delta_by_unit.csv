@@ -1,0 +1,605 @@
+Model,Country,Forest type,Stratum,BAU,Stands,AM1,AM2,AM3,AM4
+PICUS,Austria,Conifer-broadleaf type 02,Zone 1,1 (SSW),8,-13,18,,-11
+PICUS,Austria,Conifer-broadleaf type 02,Zone 2,1 (SSW),21,8,12,2,-37
+PICUS,Austria,Mixed type 01,Zone 1,1 (SC),7,-11,45,,58
+PICUS,Austria,Mixed type 05,Zone 1,1 (SC),2,76,57,,10
+PICUS,Austria,Mixed type 05,Zone 2,1 (SC),8,17,24,9,8
+PICUS,Austria,Mixed type 05,Zone 3,1 (SC),9,27,35,21,9
+PICUS,Austria,PicAb - FagSy,Zone 2,1 (SC),13,-12,-51,,-72
+PICUS,Austria,PicAb - FagSy,Zone 3,1 (SC),3,13,5,,-1
+PICUS,Austria,PicAb - LarDe,Zone 2,1 (CC),6,-24,-26,,-55
+PICUS,Austria,Picea abies with Larix decidua,Zone 2,1 (CC),4,-29,-61,,-107
+PICUS,Austria,Picea abies with Larix decidua,Zone 2,2 (SC),4,-19,-51,,-97
+PICUS,Austria,Picea abies with Larix decidua,Zone 3,1 (CC),6,-5,-22,,-31
+PICUS,Austria,Picea abies with Larix decidua,Zone 3,2 (SC),6,-4,-21,,-30
+PICUS,Austria,Picea abies with broadleaves,Zone 1,1 (CC),4,-55,13,,-20
+PICUS,Austria,Picea abies with broadleaves,Zone 1,2 (SC),4,-35,33,,-1
+PICUS,Austria,Picea abies with broadleaves,Zone 2,1 (CC),7,2,-34,,-33
+PICUS,Austria,Picea abies with broadleaves,Zone 2,2 (SC),7,26,-11,,-10
+PICUS,Austria,"Picea abies, few broadleaves",Zone 1,1 (CC),9,-72,-34,,-76
+PICUS,Austria,"Picea abies, few broadleaves",Zone 1,2 (SC),9,-51,-12,,-55
+PICUS,Austria,"Picea abies, few broadleaves",Zone 2,1 (CC),75,-26,-45,,-65
+PICUS,Austria,"Picea abies, few broadleaves",Zone 2,2 (SC),75,-12,-31,,-51
+PICUS,Belgium,Broadleaf type 01,Zone 1,1 (SW),28,3,38,37,40
+PICUS,Belgium,FagSy - FraEx,Zone 1,1 (SW),1,4,58,30,36
+PICUS,Belgium,Mixed type 02,Zone 1,1 (CC),5,75,35,25,47
+PICUS,Belgium,Mixed type 02,Zone 1,2 (SW),5,96,56,46,68
+PICUS,Belgium,PinSy,Zone 1,1 (CC),1,-1,-91,-74,-89
+PICUS,Bulgaria,Broadleaf type 12,Zone 1,1 (SW),1,38,12,52,42
+PICUS,Bulgaria,Broadleaf type 12,Zone 2,1 (SW),2,-3,-3,29,21
+PICUS,Bulgaria,Broadleaf-conifer type 02,Zone 1,1 (SW),2,12,-27,17,29
+PICUS,Bulgaria,Broadleaf-conifer type 02,Zone 2,1 (SW),6,-8,22,35,24
+PICUS,Bulgaria,Conifer type 05,Zone 1,1 (SW),2,25,16,17,-1
+PICUS,Bulgaria,Conifer type 05,Zone 1,2 (GS),2,7,-3,-1,-19
+PICUS,Bulgaria,Conifer type 06,Zone 2,1 (SW),1,43,22,47,69
+PICUS,Bulgaria,Conifer-broadleaf type 01,Zone 1,1 (SW),1,14,19,7,-19
+PICUS,Bulgaria,Conifer-broadleaf type 01,Zone 1,2 (GS),1,-10,-4,-17,-42
+PICUS,Bulgaria,Conifer-broadleaf type 04,Zone 1,1 (SW),1,-44,-68,-62,-64
+PICUS,Bulgaria,FagSy,Zone 1,1 (SW),8,0,32,8,24
+PICUS,Bulgaria,Mixed type 01,Zone 1,1 (SW),3,29,63,51,40
+PICUS,Bulgaria,Mixed type 01,Zone 1,2 (GS),3,-19,15,3,-8
+PICUS,Bulgaria,PinNi,Zone 1,1 (SW),7,41,26,25,2
+PICUS,Bulgaria,PinNi,Zone 1,2 (GS),7,8,-7,-8,-31
+PICUS,Bulgaria,PinNi - PinSy,Zone 1,1 (SW),3,63,41,32,12
+PICUS,Bulgaria,PinSy,Zone 1,1 (SW),3,23,-4,0,-5
+PICUS,Bulgaria,PinSy - FagSy,Zone 2,1 (SW),1,83,91,81,29
+PICUS,Bulgaria,PinSy - PinNi,Zone 1,1 (SW),3,24,29,33,16
+PICUS,Czechia,Broadleaf type 05,Zone 1,1 (SW),3,77,49,31,35
+PICUS,Czechia,Broadleaf-conifer type 02,Zone 1,1 (CC),2,8,44,-27,27
+PICUS,Czechia,Conifer type 01,Zone 1,1 (SC),10,-28,44,-35,12
+PICUS,Czechia,Conifer type 02,Zone 1,1 (SC),9,-139,-6,-53,-39
+PICUS,Czechia,Conifer type 02,Zone 1,2 (SW),9,-131,2,-45,-31
+PICUS,Czechia,Conifer-broadleaf type 01,Zone 1,1 (CC),7,-16,26,-38,-3
+PICUS,Czechia,Conifer-broadleaf type 01,Zone 1,2 (SC),7,-6,36,-28,8
+PICUS,Czechia,Conifer-broadleaf type 02,Zone 1,1 (SW),11,-13,25,-15,-6
+PICUS,Czechia,Conifer-broadleaf type 02,Zone 1,2 (SC),11,-32,6,-34,-25
+PICUS,Czechia,FagSy (BDEN),Zone 1,1 (SW),7,107,98,13,50
+PICUS,Czechia,FagSy (CZE),Zone 1,1 (SW),12,116,85,29,62
+PICUS,Czechia,FagSy (CZE),Zone 2,1 (SW),3,175,126,138,101
+PICUS,Czechia,FagSy - PicAb,Zone 1,1 (SW),5,52,61,4,18
+PICUS,Czechia,Mixed type 01,Zone 1,1 (CC),33,-4,45,-29,2
+PICUS,Czechia,Mixed type 01,Zone 1,2 (SC),33,5,54,-20,10
+PICUS,Czechia,Mixed type 02 (BDEN),Zone 1,1 (SW),10,3,154,96,120
+PICUS,Czechia,Mixed type 02 (CZE),Zone 1,1 (CC),13,-83,17,19,10
+PICUS,Czechia,Mixed type 02 (CZE),Zone 1,2 (SW),13,-28,71,73,65
+PICUS,Czechia,Mixed type 03,Zone 1,1 (SW),8,39,95,11,60
+PICUS,Czechia,Mixed type 05,Zone 1,1 (GS),3,24,28,-5,13
+PICUS,Czechia,PicAb - FagSy,Zone 2,1 (SC),5,15,2,15,-24
+PICUS,Czechia,PicAb - FagSy,Zone 2,2 (SW),5,24,10,23,-15
+PICUS,Czechia,PicAb - FagSy,Zone 2,3 (GS),5,124,110,124,85
+PICUS,Czechia,PicAb - LarDe,Zone 1,1 (SW),3,5,35,-22,3
+PICUS,Czechia,PicAb - LarDe,Zone 1,2 (SC),3,5,36,-21,4
+PICUS,Czechia,PicAb - PinSy,Zone 1,1 (SC),26,-95,-15,-50,-42
+PICUS,Czechia,PicAb - PinSy,Zone 1,2 (SW),26,-95,-15,-51,-43
+PICUS,Czechia,Picea abies with Larix decidua,Zone 1,1 (CC),6,-8,42,-43,-6
+PICUS,Czechia,Picea abies with Larix decidua,Zone 1,2 (SC),6,-4,47,-39,-1
+PICUS,Czechia,Picea abies with broadleaves,Zone 1,1 (CC),9,-19,13,-43,-12
+PICUS,Czechia,Picea abies with broadleaves,Zone 1,2 (SC),9,-8,24,-32,-1
+PICUS,Czechia,Picea abies with other conifers,Zone 1,1 (CC),8,-68,-8,-58,-27
+PICUS,Czechia,Picea abies with other conifers,Zone 1,2 (SC),8,-52,9,-42,-11
+PICUS,Czechia,Picea abies with some broadleaves,Zone 1,1 (CC),4,-18,24,-35,-5
+PICUS,Czechia,Picea abies with some broadleaves,Zone 1,2 (SC),4,-12,29,-30,0
+PICUS,Czechia,"Picea abies, few broadleaves",Zone 1,1 (CC),40,-10,31,-38,-9
+PICUS,Czechia,"Picea abies, few broadleaves",Zone 1,2 (SC),40,-6,35,-34,-5
+PICUS,Czechia,"Picea abies, few broadleaves",Zone 2,1 (CC),22,10,-6,2,-21
+PICUS,Czechia,"Picea abies, few broadleaves",Zone 2,2 (SC),22,22,6,14,-10
+PICUS,Czechia,"Picea abies, variable mixture",Zone 1,1 (CC),4,-8,19,-46,-22
+PICUS,Czechia,"Picea abies, variable mixture",Zone 1,2 (SC),4,3,30,-35,-11
+PICUS,Czechia,"Picea abies, variable mixture",Zone 2,1 (CC),5,24,-2,8,-23
+PICUS,Czechia,"Picea abies, variable mixture",Zone 2,2 (SC),5,37,12,21,-10
+PICUS,Czechia,PinSy - PicAb,Zone 1,1 (SW),14,-153,-39,-45,-62
+PICUS,Germany,Broadleaf type 01,Zone 1,1 (SW),109,-9,106,36,60
+PICUS,Germany,Broadleaf-conifer type 01,Zone 1,1 (GS),32,-37,89,21,64
+PICUS,Germany,Conifer type 01,Zone 1,1 (CC),39,-90,-59,-125,-104
+PICUS,Germany,Conifer type 02,Zone 1,1 (CC),52,-5,-16,-30,-49
+PICUS,Germany,Conifer-broadleaf type 01,Zone 1,1 (GS),20,-24,19,-41,-16
+PICUS,Germany,Conifer-broadleaf type 01,Zone 2,1 (GS),1,-14,32,-5,4
+PICUS,Germany,Conifer-broadleaf type 02,Zone 1,1 (GS),41,66,48,40,26
+PICUS,Germany,Conifer-broadleaf type 02,Zone 1,2 (SW),41,114,97,88,75
+PICUS,Germany,FagSy,Zone 1,1 (SW),38,-41,113,16,73
+PICUS,Germany,FagSy,Zone 1,2 (GS),38,-29,125,28,85
+PICUS,Germany,FagSy - FraEx,Zone 1,1 (GS),3,-40,138,39,99
+PICUS,Germany,FagSy - FraEx,Zone 1,2 (SW),3,-59,118,20,80
+PICUS,Germany,FagSy - LarDe,Zone 1,1 (GS),5,-31,78,-4,47
+PICUS,Germany,FagSy - PicAb,Zone 1,1 (GS),16,-8,90,11,61
+PICUS,Germany,FagSy - QuePe,Zone 1,1 (SW),1,6,47,68,67
+PICUS,Germany,FagSy - QueRo,Zone 1,1 (SW),8,6,115,59,86
+PICUS,Germany,Mixed type 01,Zone 1,1 (GS),28,-39,47,35,26
+PICUS,Germany,Mixed type 02,Zone 1,1 (GS),104,-103,36,-23,6
+PICUS,Germany,Mixed type 02,Zone 2,1 (GS),1,-26,60,27,36
+PICUS,Germany,PicAb - AbiAl,Zone 1,1 (GS),10,0,53,-25,18
+PICUS,Germany,PicAb - AbiAl,Zone 2,1 (GS),8,-62,24,29,11
+PICUS,Germany,PicAb - AbiAl - FagSy,Zone 1,1 (GS),2,-32,102,-4,58
+PICUS,Germany,PicAb - BetPe,Zone 1,1 (CC),3,-12,8,-78,-78
+PICUS,Germany,PicAb - BetPe,Zone 1,2 (SC),3,0,21,-66,-66
+PICUS,Germany,PicAb - DouFi,Zone 1,1 (CC),1,-228,-213,-242,-215
+PICUS,Germany,PicAb - DouFi,Zone 1,2 (SC),1,-163,-148,-176,-150
+PICUS,Germany,PicAb - FagSy,Zone 1,1 (GS),18,52,72,7,43
+PICUS,Germany,PicAb - FagSy,Zone 1,2 (SC),18,-20,-1,-65,-29
+PICUS,Germany,PicAb - PinSy,Zone 1,1 (CC),25,-19,-14,-45,-36
+PICUS,Germany,PicAb - PinSy,Zone 1,2 (SC),25,-39,-34,-64,-56
+PICUS,Germany,Picea abies with Larix decidua,Zone 1,1 (CC),3,7,21,-83,-73
+PICUS,Germany,Picea abies with Larix decidua,Zone 1,2 (SC),3,5,19,-85,-75
+PICUS,Germany,Picea abies with broadleaves,Zone 1,1 (CC),30,-37,8,-63,-22
+PICUS,Germany,Picea abies with broadleaves,Zone 1,2 (SC),30,-40,5,-67,-26
+PICUS,Germany,Picea abies with other conifers,Zone 1,1 (CC),17,-54,6,-52,-20
+PICUS,Germany,Picea abies with other conifers,Zone 1,2 (SC),17,-58,1,-56,-24
+PICUS,Germany,Picea abies with other conifers,Zone 2,1 (CC),5,-86,-41,-44,-69
+PICUS,Germany,Picea abies with other conifers,Zone 2,2 (SC),5,-64,-19,-22,-47
+PICUS,Germany,Picea abies with some broadleaves,Zone 1,1 (CC),2,-46,86,-52,34
+PICUS,Germany,Picea abies with some broadleaves,Zone 1,2 (SC),2,-51,80,-58,28
+PICUS,Germany,"Picea abies, few broadleaves",Zone 1,1 (CC),90,-56,-25,-119,-85
+PICUS,Germany,"Picea abies, few broadleaves",Zone 1,2 (SC),90,-47,-15,-110,-75
+PICUS,Germany,"Picea abies, few broadleaves",Zone 2,1 (CC),7,-175,-36,-10,-54
+PICUS,Germany,"Picea abies, few broadleaves",Zone 2,2 (SC),7,-208,-69,-43,-87
+PICUS,Germany,PinSy,Zone 1,1 (SW),251,61,48,38,16
+PICUS,Germany,PinSy,Zone 1,2 (CC),251,10,-4,-14,-36
+PICUS,Germany,PinSy,Zone 2,1 (SW),2,5,22,45,-10
+PICUS,Germany,PinSy,Zone 2,2 (CC),2,-27,-10,13,-41
+PICUS,Germany,PinSy - BetPe,Zone 1,1 (SW),18,80,95,41,43
+PICUS,Germany,PinSy - BetPe,Zone 1,2 (CC),18,64,79,25,27
+PICUS,Germany,PinSy - FagSy,Zone 1,1 (GS),7,40,69,21,21
+PICUS,Germany,PinSy - PicAb,Zone 1,1 (GS),34,49,20,13,-4
+PICUS,Germany,PinSy - PicAb,Zone 1,2 (SW),34,49,20,13,-4
+PICUS,Germany,PinSy - PicAb,Zone 1,3 (SC),34,-7,-35,-42,-59
+PICUS,Germany,PinSy - QueRo,Zone 1,1 (SW),17,24,67,51,44
+PICUS,Denmark,Conifer-broadleaf type 01,Zone 1,1 (CC),5,25,28,-9,48
+PICUS,Denmark,Mixed type 02,Zone 1,1 (CC),6,5,21,6,43
+PICUS,France,AbiAl - PicAb,Zone 2,1 (SEL),3,226,193,196,
+PICUS,France,AbiAl - PicAb,Zone 3,1 (SEL),1,206,162,228,
+PICUS,France,Broadleaf type 02,Zone 1,1 (SW),55,-32,70,53,69
+PICUS,France,Broadleaf type 02,Zone 3,1 (SW),1,-52,61,39,67
+PICUS,France,Broadleaf type 07,Zone 1,1 (SW),79,-20,74,67,73
+PICUS,France,Broadleaf type 07,Zone 1,2 (SW),79,-100,-7,-13,-7
+PICUS,France,Broadleaf type 12,Zone 2,1 (SW),7,-8,73,42,72
+PICUS,France,Broadleaf-conifer type 03,Zone 1,1 (SW),23,-71,23,14,24
+PICUS,France,Broadleaf-conifer type 04,Zone 1,1 (SW),2,-85,61,3,61
+PICUS,France,Broadleaf-conifer type 11,Zone 2,1 (SW),22,12,71,37,68
+PICUS,France,Conifer type 02,Zone 1,1 (CC),1,13,-9,-16,-16
+PICUS,France,Conifer type 02,Zone 2,1 (CC),1,-33,-28,-27,-31
+PICUS,France,Conifer type 05,Zone 1,1 (CC),14,-28,-29,-38,-28
+PICUS,France,Conifer type 07,Zone 2,1 (CC),2,-36,-49,-61,-79
+PICUS,France,Conifer type 08,Zone 1,1 (CC),1,-108,-76,-105,-100
+PICUS,France,Conifer type 08,Zone 2,1 (CC),6,-57,-22,-57,-59
+PICUS,France,Conifer type 09,Zone 2,1 (CC),2,8,-54,-33,-63
+PICUS,France,Conifer-broadleaf type 02,Zone 1,1 (CC),15,-42,-10,-19,-36
+PICUS,France,Conifer-broadleaf type 03,Zone 1,1 (CC),7,-47,-49,-41,-51
+PICUS,France,Conifer-broadleaf type 03,Zone 1,2 (CC),7,-35,-37,-30,-39
+PICUS,France,Conifer-broadleaf type 05,Zone 1,1 (CC),2,31,-32,-47,-57
+PICUS,France,Conifer-broadleaf type 06,Zone 1,1 (CC),5,-80,-42,-69,-47
+PICUS,France,Conifer-broadleaf type 07,Zone 2,1 (CC),7,-43,-50,-80,-69
+PICUS,France,Conifer-broadleaf type 09,Zone 2,1 (CC),4,-40,-61,-62,-79
+PICUS,France,FagSy,Zone 1,1 (SW),53,43,48,35,48
+PICUS,France,FagSy,Zone 2,1 (SW),13,-2,62,33,61
+PICUS,France,FagSy,Zone 3,1 (SW),4,24,48,31,48
+PICUS,France,FagSy - AbiAl,Zone 2,1 (SEL),5,2,41,7,25
+PICUS,France,FagSy - AbiAl,Zone 3,1 (SEL),4,8,35,4,18
+PICUS,France,FagSy - QuePe,Zone 1,1 (SW),19,11,26,14,26
+PICUS,France,FagSy - QueRo,Zone 1,1 (SW),9,8,23,5,20
+PICUS,France,Mediterranean pines,Zone 1,1 (CC),140,-142,-13,-51,-67
+PICUS,France,Mediterranean pines - QueRo,Zone 1,1 (SW),3,107,61,28,22
+PICUS,France,Mediterranean pines - QueRo,Zone 1,2 (CC),3,20,-26,-60,-66
+PICUS,France,Mixed type 02,Zone 1,1 (CC),1,-48,-49,-64,-54
+PICUS,France,Mixed type 02,Zone 1,2 (SW),1,102,102,87,96
+PICUS,France,Mixed type 03,Zone 1,1 (CC),38,-46,-46,-45,-57
+PICUS,France,Mixed type 03,Zone 1,2 (SW),38,71,71,72,60
+PICUS,France,Mixed type 04,Zone 1,1 (CC),17,-17,-9,-31,-46
+PICUS,France,Mixed type 04,Zone 2,1 (CC),1,28,-15,-46,-63
+PICUS,France,Mixed type 08,Zone 1,1 (CC),42,-54,-47,-53,-55
+PICUS,France,Mixed type 08,Zone 1,2 (SW),42,44,51,44,42
+PICUS,France,Mixed type 12,Zone 2,1 (SW),5,139,13,75,28
+PICUS,France,PicAb - AbiAl,Zone 2,1 (SEL),7,107,137,157,107
+PICUS,France,PicAb - AbiAl - FagSy,Zone 1,1 (SEL),1,65,111,99,73
+PICUS,France,PicAb - AbiAl - FagSy,Zone 2,1 (SEL),18,77,118,111,108
+PICUS,France,PicAb - FagSy,Zone 1,1 (SEL),1,54,55,109,63
+PICUS,France,PicAb - FagSy,Zone 2,1 (SEL),3,46,47,75,30
+PICUS,France,Picea abies with broadleaves,Zone 1,1 (CC),3,-29,19,-40,-51
+PICUS,France,Picea abies with broadleaves,Zone 2,1 (CC),3,19,-51,-69,-44
+PICUS,France,Picea abies with other conifers,Zone 1,1 (CC),2,-34,10,-72,-72
+PICUS,France,Picea abies with other conifers,Zone 2,1 (CC),1,13,46,-13,34
+PICUS,France,Picea abies with some broadleaves,Zone 1,1 (CC),4,-8,33,-25,-22
+PICUS,France,Picea abies with some broadleaves,Zone 2,1 (CC),5,26,-34,-41,-94
+PICUS,France,"Picea abies, few broadleaves",Zone 1,1 (CC),11,-1,31,-50,-63
+PICUS,France,"Picea abies, few broadleaves",Zone 2,1 (CC),5,-3,-16,-55,-87
+PICUS,France,PinNi,Zone 1,1 (CC),5,19,-34,-54,-63
+PICUS,France,PinSy,Zone 1,1 (CC),15,-10,-43,-41,-58
+PICUS,France,PinSy - QuePe,Zone 1,1 (CC),9,-112,-37,-34,-49
+PICUS,France,PinSy - QuePe,Zone 1,2 (SW),9,3,78,81,66
+PICUS,France,PinSy - QuePu,Zone 1,1 (CC),8,-67,-42,-70,-75
+PICUS,France,PinSy - QuePu,Zone 1,2 (SW),8,-11,13,-15,-20
+PICUS,France,PinSy - QuePu,Zone 2,1 (CC),3,-52,-20,-35,-41
+PICUS,France,PinSy - QuePu,Zone 2,2 (SW),3,17,48,33,27
+PICUS,France,QuePe,Zone 1,1 (SW),138,-31,-19,-19,-20
+PICUS,France,QuePe,Zone 1,2 (CC),138,-38,-27,-27,-27
+PICUS,France,QuePe,Zone 2,1 (SW),2,-212,-10,-20,-12
+PICUS,France,QuePe,Zone 2,2 (CC),2,-213,-11,-21,-13
+PICUS,France,QuePe,Zone 3,1 (SW),1,15,-8,-11,-4
+PICUS,France,QuePe,Zone 3,2 (CC),1,18,-4,-8,-1
+PICUS,France,QuePe - CarBe,Zone 1,1 (SW),18,-36,36,29,36
+PICUS,France,QuePe - CarBe,Zone 1,2 (COP),18,-14,58,51,58
+PICUS,France,QuePe - CasSa,Zone 1,1 (SW),12,4,55,49,54
+PICUS,France,QuePe - CasSa,Zone 1,2 (COP),12,13,64,58,63
+PICUS,France,QuePe - FagSy,Zone 1,1 (SW),24,-7,26,26,27
+PICUS,France,QuePe - FagSy,Zone 2,1 (SW),5,13,78,57,75
+PICUS,France,QuePe - PinSy,Zone 1,1 (SW),1,-18,73,64,72
+PICUS,France,QuePe - QueRo,Zone 1,1 (SW),2,42,-3,-8,-2
+PICUS,France,QuePe - QueRo,Zone 1,2 (CC),2,35,-10,-15,-9
+PICUS,Italy,Broadleaf type 02,Zone 1,1 (COP),23,104,119,108,133
+PICUS,Italy,Broadleaf type 02,Zone 1,2 (SW),23,-5,10,-1,24
+PICUS,Italy,Broadleaf type 02,Zone 1,3 (NM),23,-6,9,-2,23
+PICUS,Italy,Broadleaf-conifer type 01,Zone 2,1 (COP),5,146,195,155,191
+PICUS,Italy,Broadleaf-conifer type 01,Zone 2,2 (SW),5,14,63,22,58
+PICUS,Italy,Broadleaf-conifer type 01,Zone 2,3 (NM),5,4,54,13,49
+PICUS,Italy,Broadleaf-conifer type 01,Zone 3,1 (COP),6,30,44,27,39
+PICUS,Italy,Broadleaf-conifer type 01,Zone 3,2 (SW),6,12,25,8,21
+PICUS,Italy,Broadleaf-conifer type 01,Zone 3,3 (NM),6,-6,8,-9,4
+PICUS,Italy,Conifer type 01,Zone 2,1 (CC),3,-17,-3,-70,-114
+PICUS,Italy,Conifer type 01,Zone 2,2 (GS),3,75,90,22,-21
+PICUS,Italy,Conifer type 01,Zone 2,3 (SEL),3,36,50,-17,-60
+PICUS,Italy,Conifer type 03,Zone 2,1 (GS),2,61,32,13,-44
+PICUS,Italy,Conifer type 03,Zone 2,2 (SEL),2,58,28,9,-48
+PICUS,Italy,Conifer type 03,Zone 3,1 (GS),6,15,-9,21,-47
+PICUS,Italy,Conifer type 03,Zone 3,2 (SEL),6,29,5,35,-33
+PICUS,Italy,Conifer-broadleaf type 01,Zone 2,1 (GS),14,,,11,-7
+PICUS,Italy,Conifer-broadleaf type 01,Zone 2,2 (SEL),14,,,-17,-35
+PICUS,Italy,Conifer-broadleaf type 01,Zone 3,1 (GS),23,,,0,-24
+PICUS,Italy,Conifer-broadleaf type 01,Zone 3,2 (SEL),23,,,-39,-64
+PICUS,Italy,Mixed type 02,Zone 1,1 (GS),3,,,13,34
+PICUS,Italy,Mixed type 02,Zone 2,1 (GS),27,,,-4,0
+PICUS,Italy,Mixed type 02,Zone 3,1 (GS),35,,,-6,-6
+PICUS,Italy,"Picea abies, few broadleaves",Zone 2,1 (GS),16,27,-1,5,-63
+PICUS,Italy,"Picea abies, few broadleaves",Zone 2,2 (SEL),16,66,37,43,-24
+PICUS,Italy,"Picea abies, few broadleaves",Zone 3,1 (GS),56,48,23,10,-50
+PICUS,Italy,"Picea abies, few broadleaves",Zone 3,2 (SEL),56,36,12,-2,-62
+PICUS,Lithuania,Conifer type 06,Zone 1,1 (CC),1,-69,-9,-78,-60
+PICUS,Lithuania,Conifer type 06,Zone 1,2 (GS),1,-20,39,-30,-11
+PICUS,Lithuania,Conifer-broadleaf type 02,Zone 1,1 (SW),1,144,174,58,58
+PICUS,Lithuania,Conifer-broadleaf type 02,Zone 1,2 (GS),1,51,81,-35,-35
+PICUS,Lithuania,Conifer-broadleaf type 07,Zone 1,1 (SW),1,74,68,-15,-17
+PICUS,Lithuania,Mixed type 06,Zone 1,1 (CC),2,28,86,-37,-7
+PICUS,Lithuania,Mixed type 06,Zone 1,2 (GS),2,47,105,-18,12
+PICUS,Lithuania,Mixed type 07,Zone 1,1 (CC),3,1,63,-28,-15
+PICUS,Lithuania,Mixed type 07,Zone 1,2 (SW),3,49,111,21,33
+PICUS,Lithuania,Mixed type 09,Zone 1,1 (CC),1,42,102,-46,-24
+PICUS,Lithuania,PicAb - BetPe,Zone 1,1 (CC),1,56,128,-9,52
+PICUS,Lithuania,PicAb - BetPe,Zone 1,2 (GS),1,61,132,-5,56
+PICUS,Lithuania,PicAb - PinSy,Zone 1,1 (CC),1,-62,-20,-69,-66
+PICUS,Lithuania,PicAb - PinSy,Zone 1,2 (GS),1,-28,15,-35,-31
+PICUS,Lithuania,Picea abies with broadleaves,Zone 1,1 (CC),1,-26,64,-55,-12
+PICUS,Lithuania,Picea abies with other conifers,Zone 1,1 (CC),1,-20,85,-27,26
+PICUS,Lithuania,"Picea abies, few broadleaves",Zone 1,1 (CC),1,-53,40,-91,-37
+PICUS,Lithuania,"Picea abies, variable mixture",Zone 1,1 (CC),2,-32,38,-48,-18
+PICUS,Lithuania,PinSy,Zone 1,1 (CC),6,33,59,6,-9
+PICUS,Lithuania,PinSy - PicAb,Zone 1,1 (CC),1,37,74,-1,-2
+PICUS,Lithuania,PinSy - PicAb,Zone 1,2 (SW),1,27,64,-11,-11
+PICUS,Netherlands,FagSy - QueRo,Zone 1,1 (SW),4,-23,25,22,23
+PICUS,Netherlands,Mixed type 01,Zone 1,1 (CC),19,-2,-42,-42,-44
+PICUS,Netherlands,Picea abies with broadleaves,Zone 1,1 (CC),2,-71,-9,-73,-40
+PICUS,Netherlands,"Picea abies, few broadleaves",Zone 1,1 (CC),4,-25,22,-62,-24
+PICUS,Netherlands,PinSy,Zone 1,1 (CC),4,-66,-81,-66,-90
+PICUS,Netherlands,PinSy,Zone 1,2 (SW),4,47,32,47,24
+PICUS,Poland,Broadleaf type 01,Zone 1,1 (SW),25,-16,90,31,58
+PICUS,Poland,Broadleaf-conifer type 01,Zone 1,1 (SW),9,-1,72,45,59
+PICUS,Poland,Conifer type 01,Zone 1,1 (CC),5,-47,-31,-116,-102
+PICUS,Poland,Conifer type 02,Zone 1,1 (CC),10,40,15,-2,-20
+PICUS,Poland,Conifer-broadleaf type 01,Zone 1,1 (CC),18,-16,18,-62,-35
+PICUS,Poland,Conifer-broadleaf type 01,Zone 1,2 (SW),18,7,41,-39,-12
+PICUS,Poland,Conifer-broadleaf type 02,Zone 1,1 (SW),71,74,65,49,38
+PICUS,Poland,FagSy,Zone 1,1 (SW),34,-7,115,43,77
+PICUS,Poland,FagSy - PicAb,Zone 1,1 (SW),6,-17,43,46,55
+PICUS,Poland,FagSy - PinSy,Zone 1,1 (SW),1,25,38,102,70
+PICUS,Poland,FagSy - QuePe,Zone 1,1 (SW),6,-28,65,33,57
+PICUS,Poland,Mixed type 01,Zone 1,1 (SW),88,87,68,53,46
+PICUS,Poland,Mixed type 02,Zone 1,1 (SW),2,-49,52,19,47
+PICUS,Poland,Mixed type 02,Zone 1,2 (SW),2,-86,15,-18,9
+PICUS,Poland,PicAb - FagSy,Zone 1,1 (SW),8,8,52,4,33
+PICUS,Poland,PicAb - PinSy,Zone 1,1 (CC),21,-27,-15,-54,-47
+PICUS,Poland,Picea abies with broadleaves,Zone 1,1 (CC),4,54,84,-15,10
+PICUS,Poland,Picea abies with some broadleaves,Zone 1,1 (CC),2,-37,-40,-71,-51
+PICUS,Poland,"Picea abies, few broadleaves",Zone 1,1 (CC),17,-15,38,-72,-21
+PICUS,Poland,PinSy,Zone 1,1 (CC),387,44,23,18,-1
+PICUS,Poland,PinSy,Zone 1,2 (SW),387,50,29,24,5
+PICUS,Poland,PinSy - BetPe,Zone 1,1 (CC),15,4,11,-13,-18
+PICUS,Poland,PinSy - BetPe,Zone 1,2 (SW),15,46,52,28,24
+PICUS,Poland,PinSy - FagSy,Zone 1,1 (SW),16,91,63,69,51
+PICUS,Poland,PinSy - PicAb,Zone 1,1 (CC),19,28,31,-11,-21
+PICUS,Poland,PinSy - QueRo,Zone 1,1 (SW),18,98,65,45,39
+PICUS,Romania,Conifer type 01,Zone 2,1 (CC),10,-31,-25,-50,-30
+PICUS,Romania,Conifer type 01,Zone 2,2 (SW),10,-3,3,-22,-2
+PICUS,Romania,Conifer type 02,Zone 2,1 (SW),5,40,2,8,17
+PICUS,Romania,Conifer type 05,Zone 2,1 (SW),1,32,-9,29,7
+PICUS,Romania,Conifer-broadleaf type 01,Zone 2,1 (SW),3,-9,-8,-20,6
+PICUS,Romania,Conifer-broadleaf type 01,Zone 2,2 (SEL),3,10,11,-2,25
+PICUS,Romania,Conifer-broadleaf type 02,Zone 2,1 (SW),1,-24,8,11,-9
+PICUS,Romania,Conifer-broadleaf type 02,Zone 2,1 (SW),6,30,23,16,22
+PICUS,Romania,Conifer-broadleaf type 02,Zone 2,2 (SEL),1,66,97,100,81
+PICUS,Romania,Conifer-broadleaf type 03,Zone 1,1 (SW),30,25,44,8,34
+PICUS,Romania,Conifer-broadleaf type 03,Zone 1,1 (SW),1,90,44,89,67
+PICUS,Romania,Conifer-broadleaf type 03,Zone 1,2 (SEL),30,34,53,16,42
+PICUS,Romania,FagSy - PicAb,Zone 1,1 (SW),2,82,62,82,86
+PICUS,Romania,FagSy - PicAb,Zone 1,2 (SEL),2,48,28,48,52
+PICUS,Romania,FagSy - PicAb,Zone 2,1 (SW),1,-17,-30,-9,-9
+PICUS,Romania,FagSy - PicAb,Zone 2,2 (SEL),1,-2,-15,5,5
+PICUS,Romania,LarDe - PicAb,Zone 2,1 (SW),1,66,83,2,14
+PICUS,Romania,Mixed type 01,Zone 1,1 (SW),4,31,67,-9,32
+PICUS,Romania,Mixed type 01,Zone 1,2 (SEL),4,11,47,-29,12
+PICUS,Romania,Mixed type 01,Zone 2,1 (SW),13,38,61,8,39
+PICUS,Romania,Mixed type 01,Zone 2,2 (SEL),13,38,62,8,39
+PICUS,Romania,Mixed type 02,Zone 2,1 (SW),6,71,54,70,65
+PICUS,Romania,Mixed type 02,Zone 2,2 (SEL),6,83,67,83,77
+PICUS,Romania,PicAb - AbiAl,Zone 2,1 (CC),2,-21,-22,-59,-40
+PICUS,Romania,PicAb - AbiAl,Zone 2,2 (SW),2,19,17,-19,-1
+PICUS,Romania,PicAb - FagSy,Zone 1,1 (SW),1,17,-36,-58,-59
+PICUS,Romania,PicAb - FagSy,Zone 1,2 (SEL),1,-50,-103,-125,-127
+PICUS,Romania,PicAb - FagSy,Zone 2,1 (SW),4,12,17,-20,3
+PICUS,Romania,PicAb - FagSy,Zone 2,2 (SEL),4,54,59,22,45
+PICUS,Romania,Picea abies with broadleaves,Zone 2,1 (SW),1,-7,12,27,3
+PICUS,Romania,Picea abies with broadleaves,Zone 2,2 (SEL),1,-5,14,29,6
+PICUS,Romania,Picea abies with some broadleaves,Zone 1,1 (CC),2,-72,-21,-90,-56
+PICUS,Romania,Picea abies with some broadleaves,Zone 1,2 (SW),2,-34,18,-51,-18
+PICUS,Romania,Picea abies with some broadleaves,Zone 2,1 (CC),1,-58,-72,-97,-84
+PICUS,Romania,Picea abies with some broadleaves,Zone 2,2 (SW),1,-10,-25,-49,-36
+PICUS,Romania,"Picea abies, variable mixture",Zone 2,1 (CC),6,-17,-15,-54,-32
+PICUS,Romania,"Picea abies, variable mixture",Zone 2,2 (SW),6,2,4,-34,-12
+PICUS,Romania,PinNi,Zone 1,1 (SW),1,92,35,64,55
+PICUS,Romania,PinSy,Zone 2,1 (SW),6,40,39,82,61
+PICUS,Romania,PinSy,Zone 3,1 (SW),1,40,-16,37,17
+PICUS,Romania,PinSy - FagSy,Zone 2,1 (SW),1,46,10,56,65
+PICUS,Romania,PinSy - FagSy,Zone 2,2 (SEL),1,66,30,77,86
+PICUS,Slovenia,Broadleaf-conifer type 02,Zone 2,1 (GS),15,0,33,16,54
+PICUS,Slovenia,Conifer type 01,Zone 1,1 (GS),13,87,85,42,107
+PICUS,Slovenia,Conifer type 01,Zone 1,2 (GS),13,43,42,-1,64
+PICUS,Slovenia,Conifer type 01,Zone 2,1 (GS),4,11,17,14,82
+PICUS,Slovenia,Conifer type 01,Zone 2,2 (GS),4,-21,-15,-19,50
+PICUS,Slovenia,FagSy - AcePs,Zone 1,1 (GS),34,-39,23,3,66
+PICUS,Slovenia,PicAb - FagSy,Zone 1,1 (GS),9,15,48,13,72
+PICUS,Slovakia,Broadleaf type 05,Zone 1,1 (GS),12,-79,56,-20,27
+PICUS,Slovakia,Broadleaf-conifer type 02,Zone 1,1 (GS),16,-102,19,-19,1
+PICUS,Slovakia,Broadleaf-conifer type 02,Zone 2,1 (GS),3,-9,12,27,3
+PICUS,Slovakia,Conifer type 01,Zone 1,1 (SSW),1,22,81,5,36
+PICUS,Slovakia,Conifer-broadleaf type 01,Zone 1,1 (SSW),1,50,71,29,64
+PICUS,Slovakia,FagSy,Zone 1,1 (GS),16,-150,-24,-56,-25
+PICUS,Slovakia,FagSy,Zone 1,2 (SW),16,-89,37,5,36
+PICUS,Slovakia,FagSy,Zone 2,1 (SW),7,-8,36,5,21
+PICUS,Slovakia,FagSy,Zone 2,1 (GS),4,-40,-3,24,-20
+PICUS,Slovakia,FagSy,Zone 2,2 (GS),7,-2,42,11,27
+PICUS,Slovakia,FagSy,Zone 2,2 (SW),4,28,65,92,48
+PICUS,Slovakia,FagSy - PicAb,Zone 1,1 (GS),26,-57,38,-8,1
+PICUS,Slovakia,Mixed type 01,Zone 1,1 (GS),12,38,95,-1,31
+PICUS,Slovakia,Mixed type 02,Zone 1,1 (GS),13,25,28,9,3
+PICUS,Slovakia,Mixed type 03,Zone 1,1 (GS),7,-29,42,-18,7
+PICUS,Slovakia,Mixed type 05,Zone 1,1 (GS),2,24,23,0,20
+PICUS,Slovakia,Mixed type 05,Zone 1,2 (SSW),2,34,33,9,30
+PICUS,Slovakia,Mixed type 05,Zone 2,1 (GS),16,35,34,38,21
+PICUS,Slovakia,Mixed type 05,Zone 2,2 (SSW),16,43,42,47,29
+PICUS,Slovakia,PicAb - PinSy,Zone 1,1 (SSW),1,138,129,46,46
+PICUS,Slovakia,Picea abies with broadleaves,Zone 1,1 (SSW),1,115,129,25,44
+PICUS,Slovakia,Picea abies with broadleaves,Zone 1,2 (CC),1,37,51,-53,-34
+PICUS,Slovakia,Picea abies with some broadleaves,Zone 1,1 (SSW),1,11,106,-16,55
+PICUS,Slovakia,Picea abies with some broadleaves,Zone 1,2 (CC),1,-34,62,-60,11
+PICUS,Slovakia,"Picea abies, few broadleaves",Zone 1,1 (SSW),1,69,22,20,22
+PICUS,Slovakia,"Picea abies, few broadleaves",Zone 1,1 (SSW),10,28,70,1,22
+PICUS,Slovakia,"Picea abies, few broadleaves",Zone 1,2 (CC),1,-24,-71,-73,-71
+PICUS,Slovakia,"Picea abies, few broadleaves",Zone 1,2 (CC),10,-12,30,-40,-18
+PICUS,Slovakia,"Picea abies, few broadleaves",Zone 2,1 (SSW),20,44,45,70,30
+PICUS,Slovakia,"Picea abies, few broadleaves",Zone 2,2 (CC),20,-6,-4,20,-20
+PICUS,Slovakia,"Picea abies, variable mixture",Zone 1,1 (SSW),1,31,49,34,51
+PICUS,Slovakia,"Picea abies, variable mixture",Zone 1,2 (CC),1,-78,-60,-75,-59
+PICUS,Slovakia,PinSy,Zone 1,1 (GS),25,34,26,0,-16
+PICUS,Slovakia,PinSy,Zone 1,2 (CC),25,21,12,-14,-29
+3D-CMCC-FEM,Bulgaria,Broadleaf type 12,Zone 2,1 (SW),5,1,58,-68,-55
+3D-CMCC-FEM,Bulgaria,Broadleaf type 12,Zone 3,1 (SW),1,-30,15,-66,-62
+3D-CMCC-FEM,Bulgaria,Broadleaf-conifer type 02,Zone 2,1 (SW),1,8,46,-42,-40
+3D-CMCC-FEM,Bulgaria,Conifer type 05,Zone 2,1 (SW),7,14,34,20,-56
+3D-CMCC-FEM,Bulgaria,Conifer type 05,Zone 2,2 (GS),7,-19,-1,-15,-90
+3D-CMCC-FEM,Bulgaria,Conifer type 06,Zone 2,1 (SW),3,7,22,10,
+3D-CMCC-FEM,Bulgaria,Conifer type 08,Zone 3,1 (SW),1,-37,36,-7,
+3D-CMCC-FEM,Bulgaria,Conifer-broadleaf type 04,Zone 2,1 (SW),4,-15,-12,-13,
+3D-CMCC-FEM,Bulgaria,Picea abies with other conifers,Zone 2,1 (SW),1,26,-31,26,1
+3D-CMCC-FEM,Bulgaria,PinNi,Zone 1,1 (SW),2,117,99,98,38
+3D-CMCC-FEM,Bulgaria,PinNi,Zone 1,2 (GS),2,11,-6,-8,-68
+3D-CMCC-FEM,Bulgaria,PinSy - FagSy,Zone 2,1 (SW),4,20,75,-51,-135
+3D-CMCC-FEM,Bulgaria,PinSy - PicAb,Zone 2,1 (SW),1,-21,14,-3,
+3D-CMCC-FEM,Spain,Broadleaf type 01,Zone 1,1 (SW),74,,,-29,-112
+3D-CMCC-FEM,Spain,Broadleaf type 01,Zone 1,2 (COP),56,,,-2,-59
+3D-CMCC-FEM,Spain,Broadleaf type 02,Zone 1,1 (SW),5,,,10,
+3D-CMCC-FEM,Spain,Broadleaf type 02,Zone 1,2 (COP),10,,,-4,
+3D-CMCC-FEM,Spain,Broadleaf-conifer type 03,Zone 1,1 (GS),11,,,-33,
+3D-CMCC-FEM,Spain,Broadleaf-conifer type 03,Zone 1,2 (CC),11,-3,,54,
+3D-CMCC-FEM,Spain,Broadleaf-conifer type 08,Zone 2,1 (GS),6,,,-25,
+3D-CMCC-FEM,Spain,Broadleaf-conifer type 08,Zone 2,2 (CC),6,24,,-59,
+3D-CMCC-FEM,Spain,Mediterranean oaks - Juniperus,Zone 1,1 (CC),1,-8,,128,
+3D-CMCC-FEM,Spain,Mediterranean oaks - Mediterranean pines,Zone 1,1 (GS),12,,,-47,
+3D-CMCC-FEM,Spain,Mediterranean oaks - PinNi,Zone 1,1 (GS),6,,,-76,
+3D-CMCC-FEM,Spain,Mediterranean oaks - PinNi,Zone 2,1 (GS),14,,,-64,
+3D-CMCC-FEM,Spain,Mediterranean oaks - QueSu,Zone 1,1 (SW),34,,,10,
+3D-CMCC-FEM,Spain,Mediterranean pines - QueRo,Zone 1,1 (CC),9,-10,-76,7,-78
+3D-CMCC-FEM,Spain,QuePe,Zone 2,1 (COP),1,47,47,49,49
+3D-CMCC-FEM,Spain,QuePe,Zone 2,3 (SW),1,,,-2,-2
+3D-CMCC-FEM,Italy,Broadleaf type 02,Zone 1,2 (SW),17,43,,39,
+3D-CMCC-FEM,Italy,Broadleaf type 02,Zone 1,3 (NM),17,43,,39,
+3D-CMCC-FEM,Italy,Broadleaf type 04,Zone 2,2 (SW),4,-17,47,1,51
+3D-CMCC-FEM,Italy,Broadleaf type 04,Zone 2,3 (NM),4,-17,47,1,51
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 1,1 (COP),41,138,143,155,185
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 1,2 (SW),28,131,137,,
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 1,3 (NM),17,165,153,,
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 2,1 (COP),72,134,139,156,183
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 2,2 (SW),72,55,,,
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 2,3 (NM),27,143,123,,
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 3,1 (COP),2,103,119,128,151
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 3,2 (SW),1,23,3,,
+3D-CMCC-FEM,Italy,Broadleaf type 05,Zone 3,3 (NM),1,23,3,,
+3D-CMCC-FEM,Italy,Broadleaf-conifer type 01,Zone 3,1 (COP),3,-54,-116,-26,-45
+3D-CMCC-FEM,Italy,Broadleaf-conifer type 01,Zone 3,2 (SW),3,19,,,
+3D-CMCC-FEM,Italy,Conifer type 01,Zone 2,1 (CC),3,,,60,69
+3D-CMCC-FEM,Italy,Conifer type 01,Zone 2,2 (GS),3,,,302,311
+3D-CMCC-FEM,Italy,Conifer type 01,Zone 2,3 (SEL),3,,,-185,-176
+3D-CMCC-FEM,Italy,Conifer type 01,Zone 3,1 (CC),2,-150,-159,3,13
+3D-CMCC-FEM,Italy,Conifer type 01,Zone 3,2 (GS),2,24,15,177,187
+3D-CMCC-FEM,Italy,Conifer type 01,Zone 3,3 (SEL),2,-279,-288,-125,-115
+3D-CMCC-FEM,Italy,Conifer type 03,Zone 3,1 (GS),10,,,183,277
+3D-CMCC-FEM,Italy,Conifer type 03,Zone 3,2 (SEL),10,,,-42,53
+3D-CMCC-FEM,Italy,FagSy,Zone 1,1 (SW),151,14,,,
+3D-CMCC-FEM,Italy,FagSy,Zone 1,2 (COP),151,142,146,145,169
+3D-CMCC-FEM,Italy,FagSy,Zone 1,3 (NM),34,45,10,,
+3D-CMCC-FEM,Italy,FagSy,Zone 2,1 (SW),28,-3,,,
+3D-CMCC-FEM,Italy,FagSy,Zone 2,2 (COP),28,129,135,154,182
+3D-CMCC-FEM,Italy,FagSy,Zone 2,3 (NM),13,19,-21,,
+3D-CMCC-FEM,Italy,Mediterranean oaks,Zone 1,2 (SW),22,47,49,48,51
+3D-CMCC-FEM,Italy,Mediterranean oaks,Zone 1,3 (NM),22,47,49,48,51
+3D-CMCC-FEM,Italy,Mediterranean oaks,Zone 2,2 (SW),2,46,48,47,52
+3D-CMCC-FEM,Italy,Mediterranean oaks,Zone 2,3 (NM),2,46,48,47,52
+3D-CMCC-FEM,Italy,Mixed type 02,Zone 1,1 (GS),1,,,330,64
+3D-CMCC-FEM,Italy,Mixed type 02,Zone 2,1 (GS),2,,,75,-248
+3D-CMCC-FEM,Italy,"Picea abies, few broadleaves",Zone 2,1 (GS),6,,,59,268
+3D-CMCC-FEM,Italy,"Picea abies, few broadleaves",Zone 2,2 (SEL),6,,,-17,191
+3D-CMCC-FEM,Italy,"Picea abies, few broadleaves",Zone 3,1 (GS),14,,,79,302
+3D-CMCC-FEM,Italy,"Picea abies, few broadleaves",Zone 3,2 (SEL),14,,,-25,198
+3D-CMCC-FEM,Italy,QueCe,Zone 1,2 (SW),31,46,53,48,55
+3D-CMCC-FEM,Italy,QueCe,Zone 1,3 (NM),31,46,53,48,55
+3D-CMCC-FEM,Italy,QueCe,Zone 2,2 (SW),15,53,56,55,60
+3D-CMCC-FEM,Italy,QueCe,Zone 2,3 (NM),15,53,56,55,60
+3D-CMCC-FEM,Italy,QueCe,Zone 3,2 (SW),2,34,43,38,47
+3D-CMCC-FEM,Italy,QueCe,Zone 3,3 (NM),2,34,43,38,47
+3D-CMCC-FEM,Portugal,Eucalyptus,Zone 1,1 (CC),6,,114,47,86
+3D-CMCC-FEM,Portugal,Eucalyptus,Zone 1,2 (COP),6,,114,47,86
+3D-CMCC-FEM,Slovenia,Broadleaf-conifer type 02,Zone 2,1 (GS),4,96,-181,88,21
+3D-CMCC-FEM,Slovenia,Conifer type 01,Zone 1,1 (GS),7,-157,-117,-36,-144
+3D-CMCC-FEM,Slovenia,Conifer type 01,Zone 1,2 (GS),7,-180,-140,-60,-168
+3D-CMCC-FEM,Slovenia,FagSy,Zone 1,1 (GS),50,86,141,101,119
+3D-CMCC-FEM,Slovenia,FagSy,Zone 1,2 (SEL),50,-91,-38,-70,-64
+3D-CMCC-FEM,Slovenia,FagSy - AbiAl,Zone 1,1 (GS),7,-27,-71,-18,-49
+3D-CMCC-FEM,Slovenia,FagSy - AbiAl,Zone 2,1 (GS),3,-9,-210,-16,-217
+3D-CMCC-FEM,Slovenia,FagSy - QuePe,Zone 1,1 (GS),3,47,67,25,-2
+3D-CMCC-FEM,Slovenia,Mixed type 04,Zone 1,1 (GS),7,-108,4,17,-23
+3D-CMCC-FEM,Slovenia,Mixed type 04,Zone 2,1 (GS),4,16,-55,8,-89
+3D-CMCC-FEM,Slovenia,PicAb - AbiAl,Zone 2,1 (GS),7,157,-105,95,-162
+3D-CMCC-FEM,Slovenia,PicAb - AbiAl,Zone 2,2 (SEL),7,135,-153,52,-199
+3D-CMCC-FEM,Slovenia,PicAb - FagSy,Zone 1,1 (GS),5,-5,3,-80,-46
+3D-CMCC-FEM,Slovenia,Picea abies with some broadleaves,Zone 1,1 (GS),6,19,275,28,350
+3D-CMCC-FEM,Slovenia,Picea abies with some broadleaves,Zone 1,2 (GS),6,-3,253,6,327
+3D-CMCC-FEM,Slovenia,"Picea abies, few broadleaves",Zone 2,1 (GS),7,7,-10,-8,-59
+3D-CMCC-FEM,Slovenia,"Picea abies, few broadleaves",Zone 2,2 (GS),7,10,-8,-5,-56
+PREBAS,Finland,BetPe,North,1 (CC),4,9,10,1,-3
+PREBAS,Finland,BetPe,South,1 (CC),23,11,6,19,13
+PREBAS,Finland,BetPe - BetPu,North,1 (CC),54,1,1,-3,-2
+PREBAS,Finland,BetPe - BetPu,South,1 (CC),2,10,8,-3,11
+PREBAS,Finland,BetPe - PicAb,North,1 (CC),1,-3,-4,19,16
+PREBAS,Finland,BetPe - PinSy,South,1 (CC),14,2,3,11,8
+PREBAS,Finland,BetPu,North,1 (CC),23,7,4,15,18
+PREBAS,Finland,BetPu,South,1 (CC),9,9,8,8,5
+PREBAS,Finland,BetPu - PicAb,North,1 (CC),46,2,4,5,4
+PREBAS,Finland,BetPu - PicAb,South,1 (CC),16,11,12,17,25
+PREBAS,Finland,BetPu - PinSy,North,1 (CC),14,-3,-1,4,-3
+PREBAS,Finland,BetPu - PinSy,South,1 (CC),11,0,-4,1,3
+PREBAS,Finland,Broadleaf type 01,North,1 (CC),23,9,10,33,33
+PREBAS,Finland,Broadleaf type 01,South,1 (CC),3,-5,0,40,39
+PREBAS,Finland,Broadleaf type 02,South,1 (CC),11,0,-1,-21,-17
+PREBAS,Finland,Broadleaf type 03,North,1 (CC),3,-3,-12,35,33
+PREBAS,Finland,Broadleaf-conifer type 01,South,1 (CC),39,10,10,-5,-5
+PREBAS,Finland,Broadleaf-conifer type 02,North,1 (CC),31,4,4,23,24
+PREBAS,Finland,Broadleaf-conifer type 02,South,1 (CC),17,2,4,12,11
+PREBAS,Finland,Broadleaf-conifer type 03,North,1 (CC),7,-3,10,13,7
+PREBAS,Finland,Broadleaf-conifer type 03,South,1 (CC),15,16,10,10,-1
+PREBAS,Finland,Broadleaf-conifer type 04,South,1 (CC),2,-3,-2,-42,-9
+PREBAS,Finland,Broadleaf-conifer type 05,North,1 (CC),4,-3,2,19,15
+PREBAS,Finland,Broadleaf-conifer type 05,South,1 (CC),4,4,1,-19,-25
+PREBAS,Finland,Conifer type 01,North,1 (CC),48,7,6,5,1
+PREBAS,Finland,Conifer type 01,South,1 (CC),56,10,9,-5,-2
+PREBAS,Finland,Conifer type 02,North,1 (CC),145,5,2,14,8
+PREBAS,Finland,Conifer type 02,South,1 (CC),44,13,14,3,-1
+PREBAS,Finland,Conifer type 03,North,1 (CC),62,8,6,5,2
+PREBAS,Finland,Conifer type 03,South,1 (CC),25,11,14,-1,-8
+PREBAS,Finland,Conifer type 04,North,1 (CC),1,2,-1,-50,-46
+PREBAS,Finland,Conifer type 04,South,1 (CC),4,3,5,-18,-20
+PREBAS,Finland,Conifer type 05,North,1 (CC),6,4,3,10,11
+PREBAS,Finland,Conifer type 05,South,1 (CC),11,11,10,-7,-5
+PREBAS,Finland,Conifer-broadleaf type 01,North,1 (CC),54,5,6,6,5
+PREBAS,Finland,Conifer-broadleaf type 01,South,1 (CC),60,8,9,-16,-18
+PREBAS,Finland,Conifer-broadleaf type 02,North,1 (CC),8,-2,-1,-9,-21
+PREBAS,Finland,Conifer-broadleaf type 02,South,1 (CC),18,2,13,-13,-11
+PREBAS,Finland,Conifer-broadleaf type 03,North,1 (CC),25,9,4,21,20
+PREBAS,Finland,Conifer-broadleaf type 03,South,1 (CC),16,8,15,-8,-15
+PREBAS,Finland,Conifer-broadleaf type 04,North,1 (CC),111,6,5,3,2
+PREBAS,Finland,Conifer-broadleaf type 04,South,1 (CC),62,6,4,-12,-13
+PREBAS,Finland,Conifer-broadleaf type 05,North,1 (CC),95,4,5,-4,-5
+PREBAS,Finland,Conifer-broadleaf type 05,South,1 (CC),22,5,10,-6,-4
+PREBAS,Finland,Mixed type 01,North,1 (CC),27,5,5,4,3
+PREBAS,Finland,Mixed type 01,South,1 (CC),46,7,11,-9,-13
+PREBAS,Finland,Mixed type 02,North,1 (CC),3,6,8,7,-6
+PREBAS,Finland,Mixed type 02,South,1 (CC),25,5,5,32,30
+PREBAS,Finland,Mixed type 03,North,1 (CC),2,-5,2,-11,-9
+PREBAS,Finland,Mixed type 03,South,1 (CC),33,7,8,-14,-13
+PREBAS,Finland,Mixed type 04,North,1 (CC),21,5,6,8,9
+PREBAS,Finland,Mixed type 04,South,1 (CC),24,5,7,-22,-21
+PREBAS,Finland,Mixed type 05,North,1 (CC),3,10,9,22,33
+PREBAS,Finland,PicAb - BetPe,South,1 (CC),20,9,8,-15,-17
+PREBAS,Finland,PicAb - BetPu,North,1 (CC),23,6,7,-13,-19
+PREBAS,Finland,PicAb - BetPu,South,1 (CC),32,3,6,-16,-15
+PREBAS,Finland,PicAb - PinSy,North,1 (CC),49,-1,0,5,5
+PREBAS,Finland,PicAb - PinSy,South,1 (CC),83,6,3,-9,-11
+PREBAS,Finland,Picea abies with broadleaves,North,1 (CC),60,7,7,5,5
+PREBAS,Finland,Picea abies with broadleaves,South,1 (CC),77,6,5,-7,-8
+PREBAS,Finland,Picea abies with other conifers,North,1 (CC),4,-2,-4,-25,-22
+PREBAS,Finland,Picea abies with other conifers,South,1 (CC),14,12,10,-2,-1
+PREBAS,Finland,Picea abies with some broadleaves,North,1 (CC),39,3,5,9,8
+PREBAS,Finland,Picea abies with some broadleaves,South,1 (CC),35,8,3,-13,-10
+PREBAS,Finland,"Picea abies, few broadleaves",North,1 (CC),68,3,4,11,12
+PREBAS,Finland,"Picea abies, few broadleaves",South,1 (CC),167,3,4,-15,-14
+PREBAS,Finland,"Picea abies, variable mixture",North,1 (CC),6,4,3,10,13
+PREBAS,Finland,"Picea abies, variable mixture",South,1 (CC),9,7,6,-14,-18
+PREBAS,Finland,PinSy,North,1 (CC),373,2,2,6,2
+PREBAS,Finland,PinSy,South,1 (CC),343,6,7,-4,-7
+PREBAS,Finland,PinSy - BetPe,South,1 (CC),34,9,9,-7,-10
+PREBAS,Finland,PinSy - BetPu,North,1 (CC),93,5,5,1,-2
+PREBAS,Finland,PinSy - BetPu,South,1 (CC),16,18,13,-11,-12
+PREBAS,Finland,PinSy - PicAb,North,1 (CC),91,7,2,11,14
+PREBAS,Finland,PinSy - PicAb,South,1 (CC),93,7,7,-11,-10
+PREBAS,Norway,BetPu,All,1 (CC),48,7,6,14,11
+PREBAS,Norway,BetPu - PinSy,All,1 (CC),3,11,10,0,-5
+PREBAS,Norway,Conifer type 02,All,1 (CC),21,156,154,129,122
+PREBAS,Norway,Conifer-broadleaf type 02,All,1 (CC),10,-1,-1,13,11
+PREBAS,Norway,Conifer-broadleaf type 04,All,1 (CC),15,4,1,-3,-6
+PREBAS,Norway,Mixed type 03,All,1 (CC),1,40,36,,
+PREBAS,Norway,PicAb - BetPu,All,1 (CC),5,-7,-4,-32,-35
+PREBAS,Norway,"Picea abies, few broadleaves",All,1 (CC),11,-5,-4,-8,-6
+PREBAS,Norway,PinSy,All,1 (CC),97,103,101,84,42
+PREBAS,Norway,PinSy - BetPu,All,1 (CC),4,-3,15,-13,-16
+PREBAS,Sweden,BetPu,All,1 (CC),10,13,9,-16,-13
+PREBAS,Sweden,Betula,All,1 (CC),237,4,4,15,17
+PREBAS,Sweden,Betula - BetPu,All,1 (CC),106,4,3,12,12
+PREBAS,Sweden,Betula - PicAb,All,1 (CC),35,-8,-5,1,-1
+PREBAS,Sweden,Broadleaf type 01,All,1 (CC),9,-71,-67,,
+PREBAS,Sweden,Broadleaf type 02,All,1 (CC),46,-34,-33,-44,-42
+PREBAS,Sweden,Broadleaf type 03,All,1 (CC),59,12,11,9,8
+PREBAS,Sweden,Broadleaf type 04,All,1 (CC),70,3,2,-5,-7
+PREBAS,Sweden,Broadleaf type 05,All,1 (CC),6,-37,-47,-37,-37
+PREBAS,Sweden,Broadleaf type 06,All,1 (CC),1,-13,-12,-111,-120
+PREBAS,Sweden,Broadleaf type 07,All,1 (CC),5,-34,-36,-38,-32
+PREBAS,Sweden,Broadleaf-conifer type 01,All,1 (CC),55,7,9,7,8
+PREBAS,Sweden,Broadleaf-conifer type 02,All,1 (CC),27,6,6,-4,-2
+PREBAS,Sweden,Broadleaf-conifer type 03,All,1 (CC),5,-36,-36,-64,-54
+PREBAS,Sweden,Conifer type 01,All,1 (CC),151,7,4,-5,-5
+PREBAS,Sweden,Conifer type 02,All,1 (CC),30,13,13,-8,-8
+PREBAS,Sweden,Conifer type 03,All,1 (CC),10,28,34,23,23
+PREBAS,Sweden,Conifer-broadleaf type 01,All,1 (CC),67,2,0,-8,-7
+PREBAS,Sweden,Conifer-broadleaf type 02,All,1 (CC),168,7,6,-21,-23
+PREBAS,Sweden,Conifer-broadleaf type 03,All,1 (CC),162,5,5,-12,-12
+PREBAS,Sweden,Conifer-broadleaf type 04,All,1 (CC),63,8,7,-2,0
+PREBAS,Sweden,Mixed type 01,All,1 (CC),116,4,6,2,2
+PREBAS,Sweden,Mixed type 02,All,1 (CC),41,7,7,-6,-6
+PREBAS,Sweden,Mixed type 03,All,1 (CC),100,2,3,-6,-9
+PREBAS,Sweden,Mixed type 04,All,1 (CC),33,8,11,2,3
+PREBAS,Sweden,Mixed type 05,All,1 (CC),72,-2,-2,16,15
+PREBAS,Sweden,PicAb - Betula,All,1 (CC),166,4,5,-11,-10
+PREBAS,Sweden,PicAb - PinSy,All,1 (CC),243,2,0,-21,-23
+PREBAS,Sweden,Picea abies with broadleaves,All,1 (CC),193,4,5,-11,-10
+PREBAS,Sweden,Picea abies with other conifers,All,1 (CC),36,4,6,-18,-20
+PREBAS,Sweden,Picea abies with some broadleaves,All,1 (CC),54,5,4,-15,-22
+PREBAS,Sweden,"Picea abies, few broadleaves",All,1 (CC),512,4,5,-15,-16
+PREBAS,Sweden,PinCo,All,1 (CC),18,9,9,10,14
+PREBAS,Sweden,PinSy,All,1 (CC),671,5,4,-7,-12
+PREBAS,Sweden,PinSy - Betula,All,1 (CC),72,7,7,3,1
+PREBAS,Sweden,PinSy - PicAb,All,1 (CC),190,7,5,3,4
+PREBAS,Sweden,PopTr,All,1 (CC),11,-19,-26,-59,-68
+PREBAS,Sweden,Quercus,All,1 (CC),15,-27,-25,-32,-27

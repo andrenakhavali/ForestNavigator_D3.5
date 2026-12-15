@@ -1,0 +1,10 @@
+Measure,"G4M 8 species, original parameters","G4M 12 species, calibrated parameters"
+"Living biomass carbon above FRA 2025, 25 countries, 2000 (%)",23.3,20.7
+"Living biomass carbon above FRA 2025, 25 countries, 2020 (%)",12.3,9.0
+"Median absolute error per country, 2020 (%)",15.0,13.8
+"Bias of the total over 27 countries, 2020 (%)",11.4,7.8
+"Relative root mean square error per country, 2020 (%)",24.7,23.6
+"Countries within 15 % of FRA 2025, 2020 (of 27)",13,16
+"Correlation of country sinks with the inventories, 2018 to 2021",0.95,0.97
+"Countries matching the sign of the inventories, 2018 to 2021 (of 27)",25,26
+Mean relative root mean square error of MAI against the process-based BAU data,0.45,0.43
